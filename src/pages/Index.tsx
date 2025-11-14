@@ -1,17 +1,40 @@
-// Update this page (the content is just a fallback if you fail to update the page)
-
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import { useState } from "react";
+import { Header } from "@/components/layout/Header";
+import { Hero } from "@/components/sections/Hero";
+import { Features } from "@/components/sections/Features";
+import { Showcase } from "@/components/sections/Showcase";
+import { Security } from "@/components/sections/Security";
+import { Partners } from "@/components/sections/Partners";
+import { Cta } from "@/components/sections/Cta";
+import { Footer } from "@/components/layout/Footer";
+import { QrModal } from "@/components/modals/QrModal";
+import { ConnectModal } from "@/components/modals/ConnectModal";
 
 const Index = () => {
+  const [isQrModalOpen, setQrModalOpen] = useState(false);
+  const [isConnectModalOpen, setConnectModalOpen] = useState(false);
+
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
-        </p>
-      </div>
-      <MadeWithDyad />
+    <div className="bg-[#0A0A0C] text-white selection:bg-orange-500/30">
+      <Header 
+        onConnectClick={() => setConnectModalOpen(true)} 
+        onDownloadClick={() => setQrModalOpen(true)} 
+      />
+      <main>
+        <Hero 
+          onConnectClick={() => setConnectModalOpen(true)} 
+          onDownloadClick={() => setQrModalOpen(true)} 
+        />
+        <Features />
+        <Showcase />
+        <Security />
+        <Partners />
+        <Cta onDownloadClick={() => setQrModalOpen(true)} />
+      </main>
+      <Footer />
+
+      <QrModal isOpen={isQrModalOpen} onClose={() => setQrModalOpen(false)} />
+      <ConnectModal isOpen={isConnectModalOpen} onClose={() => setConnectModalOpen(false)} />
     </div>
   );
 };
