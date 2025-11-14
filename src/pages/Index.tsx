@@ -5,7 +5,7 @@ import { Features } from "@/components/sections/Features";
 import { OrderTypes } from "@/components/sections/OrderTypes";
 import { Showcase } from "@/components/sections/Showcase";
 import { Security } from "@/components/sections/Security";
-import { Partners } from "@/components/sections/Partners";
+import { EcosystemLogos } from "@/components/sections/EcosystemLogos";
 import { Cta } from "@/components/sections/Cta";
 import { Footer } from "@/components/layout/Footer";
 import { QrModal } from "@/components/modals/QrModal";
@@ -30,7 +30,7 @@ const Index = () => {
         <OrderTypes />
         <Showcase />
         <Security />
-        <Partners />
+        <EcosystemLogos />
         <Cta onDownloadClick={() => setQrModalOpen(true)} />
       </main>
       <Footer />
