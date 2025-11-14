@@ -36,12 +36,17 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
           
           {/* Right Column - Visual Container */}
           <div className="relative flex justify-center items-center">
-            <div className="group relative w-[min(360px,88vw)] md:w-[min(560px,60vw)] lg:w-[min(720px,42vw)] mx-auto">
+            <div className="group relative w-[min(360px,90vw)] 
+                           md:w-[540px] md:scale-110 
+                           lg:w-[580px] 
+                           xl:w-auto xl:scale-140 xl:-translate-x-20 
+                           transition-transform duration-300">
+              
               {/* Glow Effect */}
-              <div className="absolute -inset-8 z-[-1] bg-gradient-to-br from-[#FF8A00] via-[#FF4D4D] to-[#FFB300] opacity-10 blur-2xl transition-opacity duration-300 md:group-hover:opacity-20"></div>
+              <div className="absolute -inset-12 z-[-1] bg-gradient-to-br from-[#FF8A00] via-[#FF4D4D] to-[#FFB300] opacity-20 blur-3xl transition-opacity duration-300 md:group-hover:opacity-25"></div>
               
               {/* Image Frame */}
-              <div className="relative aspect-[16/10] rounded-2xl shadow-2xl shadow-black/50 transition-transform duration-300 md:group-hover:scale-[1.01] md:group-hover:-translate-y-1">
+              <div className="relative xl:w-[600px] aspect-[16/10] rounded-2xl shadow-2xl shadow-black/50 transition-transform duration-300 md:group-hover:scale-[1.01] md:group-hover:-translate-y-1">
                 {imageError ? (
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-orange-600/50 to-black text-center rounded-2xl p-4">
                     <h3 className="font-medium text-white">Mockup not provided</h3>
@@ -53,7 +58,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
                     alt="Happy Hold wallet dashboard mockup"
                     loading="lazy"
                     onError={() => setImageError(true)}
-                    className="w-full h-full object-contain rounded-2xl"
+                    className="w-full h-full object-contain object-left-center rounded-2xl pr-6"
                   />
                 )}
               </div>
