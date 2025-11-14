@@ -15,7 +15,7 @@ export const QrModal: React.FC<QrModalProps> = ({ isOpen, onClose }) => {
         </DialogHeader>
         <div className="mt-4 flex flex-col items-center gap-4">
           <ImageWithFallback
-            src="/assets/qr/qr-download.png"
+            src="/assets/QR.jpg"
             alt="Download QR Code"
             fallbackText="QR not provided yet"
             className="w-64 h-64 rounded-lg object-cover"
