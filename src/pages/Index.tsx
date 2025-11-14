@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Features } from "@/components/sections/Features";
+import { OrderTypes } from "@/components/sections/OrderTypes";
 import { Showcase } from "@/components/sections/Showcase";
 import { Security } from "@/components/sections/Security";
 import { Partners } from "@/components/sections/Partners";
@@ -26,6 +27,7 @@ const Index = () => {
           onDownloadClick={() => setQrModalOpen(true)} 
         />
         <Features />
+        <OrderTypes />
         <Showcase />
         <Security />
         <Partners />
