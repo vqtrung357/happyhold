@@ -30,8 +30,8 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
           </div>
           <div className="flex justify-center">
             <ImageWithFallback
-              src="/assets/screens/wallet-dashboard.png"
-              alt="Wallet Dashboard"
+              src="/assets/screens/hero-showcase.png"
+              alt="Happy Hold App Showcase"
               fallbackText="Image not provided"
               className="w-full max-w-md h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
             />
