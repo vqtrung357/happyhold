@@ -33,7 +33,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
               src="/assets/wallet-dashboard.png"
               alt="Happy Hold App Showcase"
               fallbackText="Image not provided"
-              className="w-full max-w-md h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
+              className="w-full max-w-xl h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
             />
           </div>
         </div>
