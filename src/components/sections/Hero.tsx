@@ -29,7 +29,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
                 Download
               </Button>
               <Button onClick={onConnectClick} size="lg" variant="outline" className="bg-transparent border-gray-600 text-gray-300 hover:bg-white/10 hover:text-white">
-                Connect (Demo)
+                Connect
               </Button>
             </div>
           </div>

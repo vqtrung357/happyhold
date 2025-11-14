@@ -61,7 +61,7 @@ export const Header: React.FC<HeaderProps> = ({ onConnectClick, onDownloadClick 
           </nav>
           <div className="hidden md:block">
             <Button onClick={onConnectClick} className="bg-transparent border border-orange-500 text-white hover:bg-orange-500/20">
-              Connect (Demo)
+              Connect
             </Button>
           </div>
           <div className="md:hidden">
@@ -80,7 +80,7 @@ export const Header: React.FC<HeaderProps> = ({ onConnectClick, onDownloadClick 
               </a>
             ))}
             <Button onClick={onConnectClick} className="bg-transparent border border-orange-500 text-white hover:bg-orange-500/20 w-4/5">
-              Connect (Demo)
+              Connect
             </Button>
           </nav>
         </div>
