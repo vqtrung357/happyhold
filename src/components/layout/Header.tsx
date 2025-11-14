@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
-import { ImageWithFallback } from "@/components/ImageWithFallback";
 import { Menu, X } from 'lucide-react';
 
 interface HeaderProps {
@@ -13,6 +12,8 @@ const navItems = ["Features", "Security", "Download", "Docs"];
 export const Header: React.FC<HeaderProps> = ({ onConnectClick, onDownloadClick }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [logoError, setLogoError] = useState(false);
+  const logoUrl = "/assets/logo.svg";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,7 +37,20 @@ export const Header: React.FC<HeaderProps> = ({ onConnectClick, onDownloadClick 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <div className="flex-shrink-0">
-            <ImageWithFallback src="/assets/brand/logo-happyhold.svg" alt="Happy Hold Logo" fallbackText="Logo" className="h-8 w-auto" />
+            <a href="/" className="block opacity-85 hover:opacity-100 transition-opacity duration-200">
+              {logoError ? (
+                <div className="h-7 md:h-[30px] lg:h-9 flex items-center font-bold text-[#EDEFF5]">
+                  Happy Hold
+                </div>
+              ) : (
+                <img
+                  src={logoUrl}
+                  alt="Happy Hold logo"
+                  className="h-7 md:h-[30px] lg:h-9 w-auto"
+                  onError={() => setLogoError(true)}
+                />
+              )}
+            </a>
           </div>
           <nav className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
