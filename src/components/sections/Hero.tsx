@@ -26,7 +26,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
               <Button onClick={onDownloadClick} size="lg" className="bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold hover:brightness-110 transition-all">
-                Download
+                Download App
               </Button>
               <Button onClick={onConnectClick} size="lg" variant="outline" className="bg-transparent border-gray-600 text-gray-300 hover:bg-white/10 hover:text-white">
                 Connect

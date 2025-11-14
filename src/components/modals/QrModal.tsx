@@ -11,7 +11,7 @@ export const QrModal: React.FC<QrModalProps> = ({ isOpen, onClose }) => {
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="bg-black/50 backdrop-blur-md border-orange-500/50 max-w-xs p-8">
         <DialogHeader>
-          <DialogTitle className="text-center text-2xl font-bold text-white">Download Happy Hold</DialogTitle>
+          <DialogTitle className="text-center text-2xl font-bold text-white">Download Happy Hold App</DialogTitle>
         </DialogHeader>
         <div className="mt-4 flex flex-col items-center gap-4">
           <ImageWithFallback

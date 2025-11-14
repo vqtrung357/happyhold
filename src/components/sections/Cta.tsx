@@ -14,7 +14,7 @@ export const Cta: React.FC<CtaProps> = ({ onDownloadClick }) => {
         <p className="mt-4 text-lg text-gray-400">Scan to install Happy Hold.</p>
         <div className="mt-8">
           <Button onClick={onDownloadClick} size="lg" className="bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold hover:brightness-110 transition-all px-10 py-6 text-lg">
-            Download
+            Download App
           </Button>
         </div>
       </div>
