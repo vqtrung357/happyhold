@@ -3,7 +3,7 @@ import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Features } from "@/components/sections/Features";
 import { OrderTypes } from "@/components/sections/OrderTypes";
-import { Showcase } from "@/components/sections/Showcase";
+import { SmartMoneyMemeScan } from "@/components/sections/SmartMoneyMemeScan";
 import { Security } from "@/components/sections/Security";
 import { EcosystemLogos } from "@/components/sections/EcosystemLogos";
 import { Cta } from "@/components/sections/Cta";
@@ -28,7 +28,7 @@ const Index = () => {
         />
         <Features />
         <OrderTypes />
-        <Showcase />
+        <SmartMoneyMemeScan />
         <Security />
         <EcosystemLogos />
         <Cta onDownloadClick={() => setQrModalOpen(true)} />
