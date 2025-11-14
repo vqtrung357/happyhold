@@ -10,22 +10,22 @@ const orderTypesData: OrderTypeCardProps[] = [
   {
     title: "Swap",
     description: "Instantly exchange one token for another on the same blockchain by connecting to DEX providers.",
-    imageSrc: "/assets/trade/swap.png",
+    imageSrc: "/assets/1.png",
   },
   {
     title: "Cross-Chain",
     description: "Bridge your assets between different blockchains seamlessly by integrating bridge protocols.",
-    imageSrc: "/assets/trade/crosschain.png",
+    imageSrc: "/assets/2.png",
   },
   {
     title: "Advanced Trade",
     description: "Advanced trading options allow you to have precise control of your orders.",
-    imageSrc: "/assets/trade/advanced.png",
+    imageSrc: "/assets/3.png",
   },
   {
     title: "Quick Trade",
     description: "Execute trades quickly with minimal steps and clear charts.",
-    imageSrc: "/assets/trade/quick.png",
+    imageSrc: "/assets/4.png",
   },
 ];
 
@@ -43,7 +43,8 @@ const OrderTypeCard: React.FC<OrderTypeCardProps> = ({ title, description, image
           ) : (
             <img
               src={imageSrc}
-              alt={`${title} screen`}
+              alt={`${title} screen mockup`}
+              loading="lazy"
               className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
               onError={() => setImgError(true)}
             />
