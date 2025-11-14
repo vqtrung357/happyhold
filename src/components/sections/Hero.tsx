@@ -1,5 +1,5 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ImageWithFallback } from "@/components/ImageWithFallback";
 
 interface HeroProps {
   onConnectClick: () => void;
@@ -7,16 +7,21 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) => {
+  const [imageError, setImageError] = useState(false);
+  const imageUrl = "/assets/wallet-dashboard.png";
+
   return (
-    <section className="relative py-20 md:py-32 overflow-hidden">
-      <div className="absolute inset-0 z-[-1] bg-radial-gradient(ellipse_at_top,_var(--tw-gradient_stops)) from-orange-900/30 via-transparent to-transparent"></div>
+    <section className="relative flex items-center justify-center min-h-[min(640px,90vh)] py-20 md:py-32 overflow-hidden">
+      <div className="absolute inset-0 z-[-2] bg-gradient-to-br from-orange-900/5 via-black to-black"></div>
+      
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="text-center md:text-left">
+        <div className="grid md:grid-cols-2 gap-x-12 lg:gap-x-16 gap-y-10 items-center">
+          {/* Left Column */}
+          <div className="text-center md:text-left max-w-xl mx-auto md:mx-0">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-[#FF8A00] via-[#FF4D4D] to-[#FFB300]">
               Hold Smarter. Earn Happier.
             </h1>
-            <p className="mt-6 text-lg md:text-xl text-gray-300 max-w-xl mx-auto md:mx-0">
+            <p className="mt-6 text-lg md:text-xl text-gray-300">
               Manage, earn, and grow your crypto portfolio with institutional-grade security and real yield strategies.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
@@ -28,13 +33,31 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
               </Button>
             </div>
           </div>
-          <div className="flex justify-center">
-            <ImageWithFallback
-              src="/assets/wallet-dashboard.png"
-              alt="Happy Hold App Showcase"
-              fallbackText="Image not provided"
-              className="w-full max-w-xl h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
-            />
+          
+          {/* Right Column - Visual Container */}
+          <div className="relative flex justify-center items-center">
+            <div className="group relative w-[min(360px,88vw)] md:w-[min(560px,60vw)] lg:w-[min(720px,42vw)] mx-auto">
+              {/* Glow Effect */}
+              <div className="absolute -inset-8 z-[-1] bg-gradient-to-br from-[#FF8A00] via-[#FF4D4D] to-[#FFB300] opacity-10 blur-2xl transition-opacity duration-300 md:group-hover:opacity-20"></div>
+              
+              {/* Image Frame */}
+              <div className="relative aspect-[16/10] rounded-2xl shadow-2xl shadow-black/50 transition-transform duration-300 md:group-hover:scale-[1.01] md:group-hover:-translate-y-1">
+                {imageError ? (
+                  <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-orange-600/50 to-black text-center rounded-2xl p-4">
+                    <h3 className="font-medium text-white">Mockup not provided</h3>
+                    <p className="text-sm text-gray-400 mt-1">Place /public/assets/wallet-dashboard.png</p>
+                  </div>
+                ) : (
+                  <img
+                    src={imageUrl}
+                    alt="Happy Hold wallet dashboard mockup"
+                    loading="lazy"
+                    onError={() => setImageError(true)}
+                    className="w-full h-full object-contain rounded-2xl"
+                  />
+                )}
+              </div>
+            </div>
           </div>
         </div>
       </div>
