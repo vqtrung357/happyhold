@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { ImageWithFallback } from "@/components/ImageWithFallback";
-import heroShowcase from "/assets/hero-showcase.png";
 
 interface HeroProps {
   onConnectClick: () => void;
@@ -10,7 +9,7 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) => {
   return (
     <section className="relative py-20 md:py-32 overflow-hidden">
-      <div className="absolute inset-0 z-[-1] bg-radial-gradient(ellipse_at_top,_var(--tw-gradient-stops)) from-orange-900/30 via-transparent to-transparent"></div>
+      <div className="absolute inset-0 z-[-1] bg-radial-gradient(ellipse_at_top,_var(--tw-gradient_stops)) from-orange-900/30 via-transparent to-transparent"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="text-center md:text-left">
@@ -31,7 +30,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
           </div>
           <div className="flex justify-center">
             <ImageWithFallback
-              src={heroShowcase}
+              src="/assets/hero-showcase.png"
               alt="Happy Hold App Showcase"
               fallbackText="Image not provided"
               className="w-full max-w-md h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
