@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { ImageWithFallback } from "@/components/ImageWithFallback";
-import heroShowcase from "../../assets/hero-showcase.webp";
 
 interface HeroProps {
   onConnectClick: () => void;
@@ -31,7 +30,7 @@ export const Hero: React.FC<HeroProps> = ({ onConnectClick, onDownloadClick }) =
           </div>
           <div className="flex justify-center">
             <ImageWithFallback
-              src={heroShowcase}
+              src="/assets/wallet-dashboard.webp"
               alt="Happy Hold App Showcase"
               fallbackText="Image not provided"
               className="w-full max-w-md h-auto rounded-2xl shadow-2xl shadow-orange-500/10"
